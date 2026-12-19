@@ -1,0 +1,23 @@
+# Secrets: never commit these
+.env
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+credentials*
+secrets/
+.aws/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Logs (real system logs may contain private data; sample logs are allowed)
+*.log
+!sample*.log
+
+# OS/editor
+.DS_Store
+.vscode/

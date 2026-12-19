@@ -1,0 +1,42 @@
+# Week 01 (21 Dec 2026 - 27 Dec 2026)
+
+## Day 1 - Mon 21 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 2 - Tue 22 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 3 - Wed 23 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 4 - Thu 24 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 5 - Fri 25 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 6 - Sat 26 Dec (project day)
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Weekly review
+- What went well:
+- What was hard:
+- Change for next week:

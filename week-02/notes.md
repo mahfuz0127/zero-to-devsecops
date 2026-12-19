@@ -1,0 +1,42 @@
+# Week 02 (28 Dec 2026 - 03 Jan 2027)
+
+## Day 8 - Mon 28 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 9 - Tue 29 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 10 - Wed 30 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 11 - Thu 31 Dec
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 12 - Fri 01 Jan
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Day 13 - Sat 02 Jan (project day)
+- Linux:
+- Python:
+- Common track:
+- Stuck on:
+
+## Weekly review
+- What went well:
+- What was hard:
+- Change for next week:

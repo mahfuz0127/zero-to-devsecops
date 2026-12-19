@@ -50,5 +50,4 @@ All security practice is done on my own machines or authorized labs (TryHackMe, 
 
 ## About me
 
-CSE student from Rajshahi, Bangladesh. 
-Contact: https://www.linkedin.com/in/mahfuz0127/
+CSE student from Rajshahi, Bangladesh. Contact: add your email or LinkedIn here.
