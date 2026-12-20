@@ -2,8 +2,6 @@
 
 Detailed answers to Q1-Q8 and Q17-Q24. For each question there is a short answer, the details, commands to try on your own CachyOS, and a self-check.
 
-**How to use this file:** read one answer, close the file, then explain it in your own words (aloud or in writing). Run the "Try it" commands in your terminal. They are all safe (they only read information), unless a note says otherwise.
-
 ---
 
 ## Q1. Operating system and kernel
