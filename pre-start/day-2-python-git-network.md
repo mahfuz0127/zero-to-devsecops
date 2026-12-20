@@ -2,8 +2,6 @@
 
 Detailed answers to Q9-Q16 and Q25-Q32. Each question has a short answer, the details, commands to try on your own CachyOS, and a self-check.
 
-**How to use this file:** read one answer, close the file, then explain it in your own words. Run the "Try it" commands. They are safe (they only read information or work in `/tmp`), unless a note says otherwise. A few need an internet connection.
-
 ---
 
 ## Q9. Programming languages and where Python fits
