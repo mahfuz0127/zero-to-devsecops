@@ -1,10 +1,10 @@
 # Week 01 (21 Dec 2026 - 27 Dec 2026)
 
 ## Day 1 - Mon 21 Dec
-- Linux:
-- Python:
-- Common track:
-- Stuck on:
+- Linux: ran cat /etc/os-release and uname -a; confirmed CachyOS, Arch-based, shell is zsh
+- Python: python --version works; installed Code - OSS
+- Common track: wrote my 6-month goal on paper; GitHub account and repo already ready
+- Stuck on: SSH push error (fixed with pull --no-rebase)
 
 ## Day 2 - Tue 22 Dec
 - Linux:
