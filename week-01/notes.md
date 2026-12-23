@@ -16,10 +16,10 @@
 
 ## Day 3 - Wed 23 Dec
 
-- Linux:
-- Python:
-- Common track:
-- Stuck on:
+- Linux: Basic terminal commands (pwd, ls, cd, cat, head, tail, less, more, touch, mkdir) and OS information.
+- Python: Functions, parameters, arguments, return values, default parameters, function calls, and basic calculations.
+- Common track: functions
+- Stuck on: Understanding function parameters, return values, and default arguments.
 
 ## Day 4 - Thu 24 Dec
 
