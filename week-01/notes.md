@@ -23,10 +23,10 @@
 
 ## Day 4 - Thu 24 Dec
 
-- Linux:
-- Python:
-- Common track:
-- Stuck on:
+- Linux: File and Directory Management (mv, cp, mkdir, rm, grep, find)
+- Python: Functions, Parameters, Return Values, and String Formatting
+- Common track: Problem-solving and command-line practice
+- Stuck on: grep preview
 
 ## Day 5 - Fri 25 Dec
 

@@ -7,3 +7,4 @@ One line per study day: `Day N (date): what I learned | hours`
 - Day 1 (21 Dec 2026): terminal basics, Python check, goal written | 1h
 - Day 2 (22 Dec 2026): Python basics, variables, data types, Linux commands | 2.5h
 - Day 3 (23 Dec 2026): Basic terminal commands (pwd, ls, cd, cat, head, tail, less, more, touch, mkdir) and OS information. Functions, parameters, arguments, return values, default parameters, function calls, and basic calculations. | 3h
+- Day 4 (24 Dec 2026): Learned Linux file management and searching commands, along with Python functions, return values, and string formatting. | 2h
