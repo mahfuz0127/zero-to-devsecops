@@ -30,10 +30,10 @@
 
 ## Day 5 - Fri 25 Dec
 
-- Linux:
-- Python:
-- Common track:
-- Stuck on:
+- Linux: Environment Variables (export, unset, echo $PATH)
+- Python: Variable Scope, Global Variables, Local Variables, and Functions
+- Common track: Programming Fundamentals and Environment Configuration
+- Stuck on: Understanding the Linux $PATH environment variable and how it works.
 
 ## Day 6 - Sat 26 Dec (project day)
 
