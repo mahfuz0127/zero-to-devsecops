@@ -1,8 +1,8 @@
 # Week 02 (28 Dec 2026 - 03 Jan 2027)
 
 ## Day 8 - Mon 28 Dec
-- Linux:
-- Python:
+- Linux: Input/Output (I/O), stdin, stdout, stderr
+- Python: Testing (Introduction) 
 - Common track:
 - Stuck on:
 
