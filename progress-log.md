@@ -11,3 +11,4 @@ One line per study day: `Day N (date): what I learned | hours`
 - Day 5 (25 Dec 2026): Learned Linux environment variables and PATH, along with Python variable scope and the difference between local and global variables. | 2h
 - Day 6 (26 Dec 2026): Week 1 project: sysinfo.py and README | 3h
 - Day 8 (28 Dec 2026): Learned the basics of Python testing and how Linux handles input and output streams, including stdin, stdout, and stderr. | 4hr
+- Day 9 (29 Dec 2026): Practice Linux output redirection and test Python programs (even/odd, largest number, average, division handling, factorial | 2h
