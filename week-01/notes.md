@@ -1,19 +1,17 @@
-# Week 03 (01 Jan 2027 - 06 Jan 2027)
+# Week 03 (01 Jan 2027 - 02 Jan 2027)
 
 ## Day 01 - Fri 01 Jan
 
 - `Python`:
-  - lesson-1: Setup and my first program
-  - lesson-2: Variable and Data Type
+  - lesson-01: Setup and my first program
+  - lesson-02: Variable and Data Type
 
 ## Day 02 - Tue 02 Jan
 
 - `Linux`:
+  - lesson-01: setup and first command
+  - lesson-02: files and folder
 - `Python`:
-  - lesson-3: input and operator.
-
-## Weekly review
-
-- What went well:
-- What was hard:
-- Change for next week:
+  - lesson-03: input and operator.
+- `git`:
+  - lesson-01: setup
