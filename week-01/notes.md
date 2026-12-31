@@ -1,19 +1,16 @@
-# Week 01 (21 Dec 2026 - 27 Dec 2026)
+# Week 03 (01 Jan 2027 - 06 Jan 2027)
 
-## Day 1 - Wed 01 Jan
+## Day 01 - Fri 01 Jan
 
-- `Python`
-  -  lesson-1: Setup and my first program
+- `Python`:
+  - lesson-1: Setup and my first program
   - lesson-2: Variable and Data Type
-  - 
 
-## 
-## Day 6 - Sat 26 Dec (project day)
+## Day 02 - Tue 02 Jan
 
-- Linux:
-- Python:
-- Common track:
-- Stuck on:
+- `Linux`:
+- `Python`:
+  - lesson-3: input and operator.
 
 ## Weekly review
 
