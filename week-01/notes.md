@@ -15,3 +15,8 @@
   - lesson-03: input and operator.
 - `git`:
   - lesson-01: setup
+
+## Day 03 - Tue 03 Jan
+
+- `Python`:
+  - lesson-04: String

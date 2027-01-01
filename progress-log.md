@@ -11,3 +11,4 @@
 
 - Day 01 (01 Jan 2027): `python` variable and datatype | 2h
 - Day 02 (02 Jan 2027): `Python` input and oprator , `linux` setut and files-folder, `git` setup | 4h
+- Day 03 (03 Jan 2027): `Python` String | 1h
